@@ -158,3 +158,7 @@ To turn on the git hooks, run `git config core.hooksPath .githooks`.
 | `infra/` | Production compose file |
 | `tests/`, `scripts/hooks/` | Tests and git hook scripts |
 | `ci-local.yaml` | Test and image build settings |
+
+## Licence
+
+mydl is released under the [MIT](LICENSE) licence.
